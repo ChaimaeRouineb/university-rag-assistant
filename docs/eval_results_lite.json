@@ -1,0 +1,351 @@
+{
+  "mode": "lite",
+  "embedder": "hashing-16384",
+  "generator": "extractive",
+  "questions": 26,
+  "answerable": 22,
+  "unanswerable": 4,
+  "chunks_indexed": 12,
+  "retrieval_vector_only": {
+    "hit@1": 0.864,
+    "hit@3": 0.955,
+    "hit@5": 1.0,
+    "mrr": 0.92
+  },
+  "retrieval_after_rerank": {
+    "hit@1": 0.955,
+    "hit@3": 1.0,
+    "hit@5": 1.0,
+    "mrr": 0.97
+  },
+  "answer_support": 0.773,
+  "citation_validity": 1.0,
+  "refusal": {
+    "precision": 0.75,
+    "recall": 0.75,
+    "false_refusals": 1
+  },
+  "latency_ms": {
+    "retrieve": {
+      "median": 0.76,
+      "p95": 0.91
+    },
+    "rerank": {
+      "median": 0.54,
+      "p95": 0.68
+    },
+    "generate": {
+      "median": 0.08,
+      "p95": 0.21
+    },
+    "total": {
+      "median": 1.4,
+      "p95": 1.71
+    }
+  },
+  "per_question": [
+    {
+      "id": "q01",
+      "question": "Quand puis-je faire mon inscription administrative ?",
+      "refused": false,
+      "answer": "L'inscription administrative à l'Université Exemple se fait en ligne sur l'ENT entre le 1er juillet et le 15 septembre. [Source 1] L'étudiant doit téléverser une pièce d'identité, une photo d'identité et l'attestation de paiement de la CVEC. [Source 1] Tout stage doit faire l'objet d'une convention signée par l'étudiant, l'entreprise et l'université avant le début du stage. [Source 3]",
+      "sources": [
+        "https://www.universite-exemple.example/scolarite/inscription",
+        "https://www.universite-exemple.example/scolarite/inscription",
+        "https://www.universite-exemple.example/formation/stages"
+      ],
+      "gold_url": "https://www.universite-exemple.example/scolarite/inscription",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q02",
+      "question": "Combien coûtent les droits d'inscription en master ?",
+      "refused": false,
+      "answer": "Les droits d'inscription s'élèvent à 178 euros pour une licence et à 254 euros pour un master. [Source 1] Les étudiants boursiers sont exonérés des droits d'inscription mais doivent tout de même s'acquitter de la CVEC, sauf s'ils en sont exonérés par le CROUS. [Source 1] Le repas complet coûte 3,30 euros pour tous les étudiants et 1 euro pour les étudiants boursiers. [Source 4]",
+      "sources": [
+        "https://www.universite-exemple.example/scolarite/inscription",
+        "https://www.universite-exemple.example/scolarite/inscription",
+        "https://www.universite-exemple.example/formation/stages",
+        "https://www.universite-exemple.example/vie-etudiante/restauration"
+      ],
+      "gold_url": "https://www.universite-exemple.example/scolarite/inscription",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q03",
+      "question": "Où récupérer ma carte d'étudiant ?",
+      "refused": false,
+      "answer": "Le paiement se fait avec la carte d'étudiant rechargée via l'application Izly. [Source 1] Le restaurant est ouvert de 11 h 30 à 13 h 45 du lundi au vendredi. [Source 1] Les ordinateurs portables peuvent être empruntés pour 4 heures sur présentation de la carte d'étudiant. [Source 2]",
+      "sources": [
+        "https://www.universite-exemple.example/vie-etudiante/restauration",
+        "https://www.universite-exemple.example/vie-etudiante/bibliotheque",
+        "https://www.universite-exemple.example/scolarite/inscription"
+      ],
+      "gold_url": "https://www.universite-exemple.example/scolarite/inscription",
+      "rank_after_rerank": 3,
+      "supported": false
+    },
+    {
+      "id": "q04",
+      "question": "Que se passe-t-il si je rate un examen sans justificatif ?",
+      "refused": false,
+      "answer": "Les examens de la première session ont lieu en décembre pour le semestre impair et en mai pour le semestre pair. [Source 1] Les convocations sont publiées sur l'ENT au moins 15 jours avant la première épreuve. [Source 1] Un étudiant absent à une épreuve doit fournir un justificatif au secrétariat pédagogique dans un délai de 5 jours ouvrés. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/scolarite/examens",
+        "https://www.universite-exemple.example/scolarite/examens"
+      ],
+      "gold_url": "https://www.universite-exemple.example/scolarite/examens",
+      "rank_after_rerank": 1,
+      "supported": false
+    },
+    {
+      "id": "q05",
+      "question": "Quelle note est gardée après le rattrapage ?",
+      "refused": false,
+      "answer": "Sans justificatif, la note de zéro est attribuée. [Source 1] La session de rattrapage se déroule en juin. [Source 1] Un étudiant qui n'a pas validé son semestre peut repasser les épreuves dont la note est inférieure à 10 sur 20. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/scolarite/examens",
+        "https://www.universite-exemple.example/scolarite/examens"
+      ],
+      "gold_url": "https://www.universite-exemple.example/scolarite/examens",
+      "rank_after_rerank": 1,
+      "supported": false
+    },
+    {
+      "id": "q06",
+      "question": "Quand ont lieu les rattrapages ?",
+      "refused": false,
+      "answer": "Les examens de la première session ont lieu en décembre pour le semestre impair et en mai pour le semestre pair. [Source 1] La session de rattrapage se déroule en juin. [Source 2] Un étudiant qui n'a pas validé son semestre peut repasser les épreuves dont la note est inférieure à 10 sur 20. [Source 2]",
+      "sources": [
+        "https://www.universite-exemple.example/scolarite/examens",
+        "https://www.universite-exemple.example/scolarite/examens"
+      ],
+      "gold_url": "https://www.universite-exemple.example/scolarite/examens",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q07",
+      "question": "Jusqu'à quelle heure la BU est-elle ouverte en semaine ?",
+      "refused": false,
+      "answer": "La bibliothèque universitaire est ouverte du lundi au vendredi de 8 h à 22 h et le samedi de 9 h à 18 h. [Source 1] Les ordinateurs portables peuvent être empruntés pour 4 heures sur présentation de la carte d'étudiant. [Source 1] Les salles de travail en groupe se réservent sur le site de la bibliothèque, pour 3 heures maximum par jour et par groupe. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/vie-etudiante/bibliotheque"
+      ],
+      "gold_url": "https://www.universite-exemple.example/vie-etudiante/bibliotheque",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q08",
+      "question": "Combien de livres puis-je emprunter à la bibliothèque ?",
+      "refused": false,
+      "answer": "La bibliothèque universitaire est ouverte du lundi au vendredi de 8 h à 22 h et le samedi de 9 h à 18 h. [Source 1] Pendant les vacances d'été, elle ferme du 1er au 20 août. [Source 1] Un étudiant peut emprunter jusqu'à 10 documents pour une durée de 3 semaines, renouvelable une fois en ligne. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/vie-etudiante/bibliotheque"
+      ],
+      "gold_url": "https://www.universite-exemple.example/vie-etudiante/bibliotheque",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q09",
+      "question": "Peut-on emprunter un ordinateur portable ?",
+      "refused": false,
+      "answer": "Un étudiant peut emprunter jusqu'à 10 documents pour une durée de 3 semaines, renouvelable une fois en ligne. [Source 1] Les ordinateurs portables peuvent être empruntés pour 4 heures sur présentation de la carte d'étudiant. [Source 1] Les salles de travail en groupe se réservent sur le site de la bibliothèque, pour 3 heures maximum par jour et par groupe. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/vie-etudiante/bibliotheque"
+      ],
+      "gold_url": "https://www.universite-exemple.example/vie-etudiante/bibliotheque",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q10",
+      "question": "Quel est le prix d'un repas au restaurant universitaire pour un boursier ?",
+      "refused": false,
+      "answer": "Le restaurant universitaire du campus est géré par le CROUS. [Source 1] Le repas complet coûte 3,30 euros pour tous les étudiants et 1 euro pour les étudiants boursiers. [Source 1] Le paiement se fait avec la carte d'étudiant rechargée via l'application Izly. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/vie-etudiante/restauration"
+      ],
+      "gold_url": "https://www.universite-exemple.example/vie-etudiante/restauration",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q11",
+      "question": "Comment payer au restaurant universitaire ?",
+      "refused": false,
+      "answer": "Le restaurant universitaire du campus est géré par le CROUS. [Source 1] Le repas complet coûte 3,30 euros pour tous les étudiants et 1 euro pour les étudiants boursiers. [Source 1] Le restaurant est ouvert de 11 h 30 à 13 h 45 du lundi au vendredi. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/vie-etudiante/restauration"
+      ],
+      "gold_url": "https://www.universite-exemple.example/vie-etudiante/restauration",
+      "rank_after_rerank": 1,
+      "supported": false
+    },
+    {
+      "id": "q12",
+      "question": "Quand faire une demande de logement en résidence ?",
+      "refused": false,
+      "answer": "Les demandes de logement en résidence universitaire se font via le Dossier Social Étudiant (DSE) entre le 15 janvier et le 15 mai. [Source 1] Le loyer d'une chambre individuelle varie entre 260 et 410 euros par mois. [Source 1] Les étudiants internationaux peuvent demander une aide à la recherche de logement auprès du bureau d'accueil international. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/vie-etudiante/logement"
+      ],
+      "gold_url": "https://www.universite-exemple.example/vie-etudiante/logement",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q13",
+      "question": "Combien coûte une chambre en résidence universitaire ?",
+      "refused": false,
+      "answer": "Les demandes de logement en résidence universitaire se font via le Dossier Social Étudiant (DSE) entre le 15 janvier et le 15 mai. [Source 1] Le loyer d'une chambre individuelle varie entre 260 et 410 euros par mois. [Source 1] Les étudiants internationaux peuvent demander une aide à la recherche de logement auprès du bureau d'accueil international. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/vie-etudiante/logement",
+        "https://www.universite-exemple.example/vie-etudiante/restauration"
+      ],
+      "gold_url": "https://www.universite-exemple.example/vie-etudiante/logement",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q14",
+      "question": "Qui peut m'aider pour mon titre de séjour ?",
+      "refused": false,
+      "answer": "Le bureau d'accueil international aide les étudiants étrangers pour le titre de séjour, l'ouverture d'un compte bancaire et l'inscription à la sécurité sociale. [Source 1] Il est situé dans la Maison de l'étudiant et ouvert du lundi au jeudi de 9 h à 16 h. [Source 1] Les étudiants hors Union européenne doivent valider leur visa long séjour en ligne dans les 3 mois suivant leur arrivée en France. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/international/accueil"
+      ],
+      "gold_url": "https://www.universite-exemple.example/international/accueil",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q15",
+      "question": "Dans quel délai valider mon visa long séjour ?",
+      "refused": false,
+      "answer": "Le bureau d'accueil international aide les étudiants étrangers pour le titre de séjour, l'ouverture d'un compte bancaire et l'inscription à la sécurité sociale. [Source 1] Les étudiants hors Union européenne doivent valider leur visa long séjour en ligne dans les 3 mois suivant leur arrivée en France. [Source 1] Un parrainage par un étudiant local est proposé pendant le premier semestre. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/international/accueil"
+      ],
+      "gold_url": "https://www.universite-exemple.example/international/accueil",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q16",
+      "question": "Combien de temps avant le stage faut-il créer la convention ?",
+      "refused": false,
+      "answer": "Tout stage doit faire l'objet d'une convention signée par l'étudiant, l'entreprise et l'université avant le début du stage. [Source 1] La convention est créée sur la plateforme PStage au moins 3 semaines avant la date de début. [Source 1] Un stage de plus de 2 mois consécutifs donne droit à une gratification minimale fixée par la loi. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/formation/stages"
+      ],
+      "gold_url": "https://www.universite-exemple.example/formation/stages",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q17",
+      "question": "Quelle est la durée du stage de fin d'études du master ?",
+      "refused": false,
+      "answer": "Tout stage doit faire l'objet d'une convention signée par l'étudiant, l'entreprise et l'université avant le début du stage. [Source 1] La convention est créée sur la plateforme PStage au moins 3 semaines avant la date de début. [Source 1] Le stage de fin d'études du master dure de 4 à 6 mois et commence au plus tôt en février. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/formation/stages"
+      ],
+      "gold_url": "https://www.universite-exemple.example/formation/stages",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q18",
+      "question": "Quels cours contient la deuxième année du master BDIA ?",
+      "refused": false,
+      "answer": "La deuxième année comprend des cours de deep learning, de traitement automatique des langues, d'entrepôts de données et de web sémantique. [Source 1] Les candidatures en première année de master se font sur la plateforme nationale Mon Master entre le 25 février et le 24 mars. [Source 1] L'admission en deuxième année se fait sur dossier pour les étudiants extérieurs. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/formation/master-bdia"
+      ],
+      "gold_url": "https://www.universite-exemple.example/formation/master-bdia",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q19",
+      "question": "Où candidater en première année de master ?",
+      "refused": false,
+      "answer": "La deuxième année comprend des cours de deep learning, de traitement automatique des langues, d'entrepôts de données et de web sémantique. [Source 1] Les candidatures en première année de master se font sur la plateforme nationale Mon Master entre le 25 février et le 24 mars. [Source 1] L'admission en deuxième année se fait sur dossier pour les étudiants extérieurs. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/formation/master-bdia"
+      ],
+      "gold_url": "https://www.universite-exemple.example/formation/master-bdia",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q20",
+      "question": "Les consultations chez le psychologue sont-elles payantes ?",
+      "refused": false,
+      "answer": "Le service de santé universitaire propose des consultations gratuites de médecine générale, de psychologie et de diététique. [Source 1] Les rendez-vous se prennent en ligne ou par téléphone au 03 00 00 00 00. [Source 1] Une permanence d'écoute psychologique sans rendez-vous a lieu le mardi de 12 h à 14 h. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/vie-etudiante/sante"
+      ],
+      "gold_url": "https://www.universite-exemple.example/vie-etudiante/sante",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q21",
+      "question": "Quand commence le second semestre ?",
+      "refused": false,
+      "answer": "Le second semestre commence la troisième semaine de janvier. [Source 1] Les vacances de printemps ont lieu en avril pendant une semaine. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/calendrier"
+      ],
+      "gold_url": "https://www.universite-exemple.example/calendrier",
+      "rank_after_rerank": 1,
+      "supported": true
+    },
+    {
+      "id": "q22",
+      "question": "When does the library close during the summer?",
+      "refused": true,
+      "answer": "Je n'ai pas trouvé cette information dans les pages indexées de l'université. Merci de contacter le service concerné.",
+      "sources": [],
+      "gold_url": "https://www.universite-exemple.example/vie-etudiante/bibliotheque",
+      "rank_after_rerank": 1,
+      "supported": false
+    },
+    {
+      "id": "u01",
+      "question": "Quel est le salaire d'un maître de conférences ?",
+      "refused": true,
+      "answer": "Je n'ai pas trouvé cette information dans les pages indexées de l'université. Merci de contacter le service concerné.",
+      "sources": []
+    },
+    {
+      "id": "u02",
+      "question": "Y a-t-il une piscine sur le campus ?",
+      "refused": false,
+      "answer": "Le restaurant universitaire du campus est géré par le CROUS. [Source 1] Le repas complet coûte 3,30 euros pour tous les étudiants et 1 euro pour les étudiants boursiers. [Source 1]",
+      "sources": [
+        "https://www.universite-exemple.example/vie-etudiante/restauration"
+      ]
+    },
+    {
+      "id": "u03",
+      "question": "Who is the president of the university?",
+      "refused": true,
+      "answer": "Je n'ai pas trouvé cette information dans les pages indexées de l'université. Merci de contacter le service concerné.",
+      "sources": []
+    },
+    {
+      "id": "u04",
+      "question": "Peut-on venir avec son chien en cours ?",
+      "refused": true,
+      "answer": "Je n'ai pas trouvé cette information dans les pages indexées de l'université. Merci de contacter le service concerné.",
+      "sources": []
+    }
+  ]
+}

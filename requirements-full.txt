@@ -1,0 +1,10 @@
+# Full mode: the original project's model stack (GPU recommended for Mistral-7B)
+-r requirements-lite.txt
+sentence-transformers>=2.6
+faiss-cpu>=1.7.4
+torch>=2.1
+transformers>=4.40
+accelerate>=0.27
+streamlit>=1.32
+requests>=2.31
+scrapy>=2.11

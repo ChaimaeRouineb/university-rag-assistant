@@ -1,0 +1,23 @@
+flowchart TB
+    subgraph Ingestion["Ingestion (offline)"]
+        direction LR
+        A[Scrapy crawler<br/>university website] --> B[HTML cleaning<br/>nav, scripts, footers removed]
+        B --> C[Deduplication]
+        C --> D[Recursive splitter<br/>500 chars, overlap 80]
+        D --> E[Embeddings<br/>full: multilingual mpnet 768 dims<br/>lite: hashing n-grams]
+        E --> F[(Vector index<br/>full: FAISS IndexFlatIP<br/>lite: NumPy)]
+    end
+    subgraph Query["Question answering (online)"]
+        direction LR
+        Q[Student question] --> G[Embed question]
+        G --> H[Top 50 by cosine]
+        F --> H
+        H --> I[Rerank<br/>full: BGE cross-encoder<br/>lite: weighted word coverage]
+        I --> J{Best score<br/>above threshold?}
+        J -- no --> R[Refusal: not in the pages]
+        J -- yes --> K[Keep 25, send 3-5 chunks]
+        K --> L[Answer with Source n citations<br/>full: Mistral-7B-Instruct<br/>lite: extractive]
+    end
+    L --> M[FastAPI /ask]
+    R --> M
+    M --> N[Streamlit chat<br/>clickable sources]

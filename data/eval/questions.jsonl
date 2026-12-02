@@ -1,0 +1,26 @@
+{"id": "q01", "question": "Quand puis-je faire mon inscription administrative ?", "gold_url": "https://www.universite-exemple.example/scolarite/inscription", "gold_phrase": "15 septembre"}
+{"id": "q02", "question": "Combien coûtent les droits d'inscription en master ?", "gold_url": "https://www.universite-exemple.example/scolarite/inscription", "gold_phrase": "254 euros"}
+{"id": "q03", "question": "Où récupérer ma carte d'étudiant ?", "gold_url": "https://www.universite-exemple.example/scolarite/inscription", "gold_phrase": "guichet unique"}
+{"id": "q04", "question": "Que se passe-t-il si je rate un examen sans justificatif ?", "gold_url": "https://www.universite-exemple.example/scolarite/examens", "gold_phrase": "zéro"}
+{"id": "q05", "question": "Quelle note est gardée après le rattrapage ?", "gold_url": "https://www.universite-exemple.example/scolarite/examens", "gold_phrase": "meilleure des deux notes"}
+{"id": "q06", "question": "Quand ont lieu les rattrapages ?", "gold_url": "https://www.universite-exemple.example/scolarite/examens", "gold_phrase": "juin"}
+{"id": "q07", "question": "Jusqu'à quelle heure la BU est-elle ouverte en semaine ?", "gold_url": "https://www.universite-exemple.example/vie-etudiante/bibliotheque", "gold_phrase": "22 h"}
+{"id": "q08", "question": "Combien de livres puis-je emprunter à la bibliothèque ?", "gold_url": "https://www.universite-exemple.example/vie-etudiante/bibliotheque", "gold_phrase": "10 documents"}
+{"id": "q09", "question": "Peut-on emprunter un ordinateur portable ?", "gold_url": "https://www.universite-exemple.example/vie-etudiante/bibliotheque", "gold_phrase": "4 heures"}
+{"id": "q10", "question": "Quel est le prix d'un repas au restaurant universitaire pour un boursier ?", "gold_url": "https://www.universite-exemple.example/vie-etudiante/restauration", "gold_phrase": "1 euro"}
+{"id": "q11", "question": "Comment payer au restaurant universitaire ?", "gold_url": "https://www.universite-exemple.example/vie-etudiante/restauration", "gold_phrase": "Izly"}
+{"id": "q12", "question": "Quand faire une demande de logement en résidence ?", "gold_url": "https://www.universite-exemple.example/vie-etudiante/logement", "gold_phrase": "15 janvier"}
+{"id": "q13", "question": "Combien coûte une chambre en résidence universitaire ?", "gold_url": "https://www.universite-exemple.example/vie-etudiante/logement", "gold_phrase": "260 et 410 euros"}
+{"id": "q14", "question": "Qui peut m'aider pour mon titre de séjour ?", "gold_url": "https://www.universite-exemple.example/international/accueil", "gold_phrase": "bureau d'accueil international"}
+{"id": "q15", "question": "Dans quel délai valider mon visa long séjour ?", "gold_url": "https://www.universite-exemple.example/international/accueil", "gold_phrase": "3 mois"}
+{"id": "q16", "question": "Combien de temps avant le stage faut-il créer la convention ?", "gold_url": "https://www.universite-exemple.example/formation/stages", "gold_phrase": "3 semaines"}
+{"id": "q17", "question": "Quelle est la durée du stage de fin d'études du master ?", "gold_url": "https://www.universite-exemple.example/formation/stages", "gold_phrase": "4 à 6 mois"}
+{"id": "q18", "question": "Quels cours contient la deuxième année du master BDIA ?", "gold_url": "https://www.universite-exemple.example/formation/master-bdia", "gold_phrase": "deep learning"}
+{"id": "q19", "question": "Où candidater en première année de master ?", "gold_url": "https://www.universite-exemple.example/formation/master-bdia", "gold_phrase": "Mon Master"}
+{"id": "q20", "question": "Les consultations chez le psychologue sont-elles payantes ?", "gold_url": "https://www.universite-exemple.example/vie-etudiante/sante", "gold_phrase": "gratuites"}
+{"id": "q21", "question": "Quand commence le second semestre ?", "gold_url": "https://www.universite-exemple.example/calendrier", "gold_phrase": "troisième semaine de janvier"}
+{"id": "q22", "question": "When does the library close during the summer?", "gold_url": "https://www.universite-exemple.example/vie-etudiante/bibliotheque", "gold_phrase": "20 août"}
+{"id": "u01", "question": "Quel est le salaire d'un maître de conférences ?", "gold_url": null, "gold_phrase": null}
+{"id": "u02", "question": "Y a-t-il une piscine sur le campus ?", "gold_url": null, "gold_phrase": null}
+{"id": "u03", "question": "Who is the president of the university?", "gold_url": null, "gold_phrase": null}
+{"id": "u04", "question": "Peut-on venir avec son chien en cours ?", "gold_url": null, "gold_phrase": null}

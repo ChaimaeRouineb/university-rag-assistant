@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uniassist"
+version = "1.0.0"
+description = "Retrieval-augmented assistant that answers student questions from university web pages, with cited sources"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Chaimae Rouineb" }]
+dependencies = ["numpy>=1.24", "scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.27", "pydantic>=2"]
+full = ["sentence-transformers>=2.6", "faiss-cpu>=1.7.4", "torch>=2.1", "transformers>=4.40", "accelerate>=0.27"]
+ui = ["streamlit>=1.32", "requests>=2.31"]
+crawl = ["scrapy>=2.11"]
+dev = ["pytest>=7", "httpx>=0.27", "ruff>=0.4"]
+
+[project.scripts]
+uniassist = "uniassist.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["B008"]  # FastAPI's Depends() in argument defaults is the documented pattern
